@@ -20,7 +20,7 @@ ext {
         // 内存泄露
         leakCanary2 : true,
         // 应用前后台监听
-        lifecycleProcess : true,
+        lifecycleProcess : false,
 
         // 通常来说以上都需要为 true
 
@@ -32,7 +32,6 @@ ext {
         retrofit2 : false,
         retrofit2RxJava2 : false,
 
-        swipeRefreshLayout : false,
         glide : false,
 
         // 权限申请
