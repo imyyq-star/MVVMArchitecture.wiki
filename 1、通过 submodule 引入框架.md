@@ -10,7 +10,7 @@
 Plugin with id 'com.android.library' not found
 ```
 
-框架没有通过远程仓库的形式发布，考虑到需求是多种多样的，而且此类型的框架并没有说一定就是固定的，因此我期望它是随时可改的，同时也能具备随时更新的能力，因此，我决定采用 Git 子模块的方式，即 git submodule。
+源码方式引入框架，可采用 Git 子模块的方式，即 git submodule。
 
 ## 1、初始化你的项目
 首先你的项目得是一个 git 仓库，即有没有 .git 这个隐藏的文件夹，如果没有，你需要通过 **git init** 初始化你的仓库，然后修改你的 .gitignore 文件，该文件可直接拷贝本框架的。
@@ -32,7 +32,18 @@ git submodule add git@github.com:imyyq-star/MVVMArchitecture.git
 
 子仓库的更新和普通仓库更新没什么区别的，都是通过 git pull 命令。这部分是 git 的使用知识。
 
-## 3、引入完成后
+## 3、源码更新的问题
+我会不定期保持对框架的更新和修改，你要是保持更新的话，也许需要同步修改下代码，比如 GlobalConfig.gIsBetaSaveLog 字段名字改成了 gIsSaveLog，**请自行斟酌是否更新源码到最新**，建议保持最新，前期可能有些小修补，但不会影响稳定性。
+
+你的项目将框架作为子仓库引入后，如上图的完整项目结构，框架文件夹显示：
+
+```
+MVVMArchitecture @ b36fbbd
+```
+
+@ 后面的符号就是当前项目所关联框架的 commit id，所以如果你把框架更新到最新了，想反悔，都可以找到该 id 进行恢复的，这块也是 git 方面的知识。
+
+## 4、引入完成后
 
 引入完成后，你的项目 git 仓库会出现两个文件：.gitmodules，MVVMArchitecture，这两个文件是要被纳入仓库中管理起来的，每次更新了框架的代码，MVVMArchitecture 文件将会变化，该变化需要被仓库管理起来。
 
