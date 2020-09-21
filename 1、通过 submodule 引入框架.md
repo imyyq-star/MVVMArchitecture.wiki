@@ -1,3 +1,5 @@
+**要么通过远程仓库引入框架，要么通过 submodule 引入框架源码，二选一，要通过远程仓库引入，详见： [Wiki - 0、通过远程仓库引入框架](https://github.com/imyyq-star/MVVMArchitecture/wiki/0%E3%80%81%E9%80%9A%E8%BF%87%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93%E5%BC%95%E5%85%A5%E6%A1%86%E6%9E%B6)，如果是你是通过远程仓库引入的，那么本篇和（Wiki - 2、通过 submodule 引入框架 - 基本配置）都不用看了。**
+
 如果你对 AS 的项目结构熟悉的话，就知道从源码结构上看，框架并不是一个完整的 Android 项目，如下：
 
 ![图1](https://imyyq.coding.net/p/MyMarkdownImg/d/MyMarkdownImg/git/raw/master/6b01dc8046e0d4f99f3096e3ae63e461716e687c909fb624892765406bbcb486.png)  
