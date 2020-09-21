@@ -1,3 +1,6 @@
+**要么通过远程仓库引入框架，要么通过 submodule 引入框架源码，二选一，要通过远程仓库引入，详见： [Wiki - 0、通过远程仓库引入框架](https://github.com/imyyq-star/MVVMArchitecture/wiki/0%E3%80%81%E9%80%9A%E8%BF%87%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93%E5%BC%95%E5%85%A5%E6%A1%86%E6%9E%B6)，如果是你是通过远程仓库引入的，那么本篇和（Wiki - 1、通过 submodule 引入框架）都不用看了。**
+
+
 ## 1、在你项目根目录中的 settings.gradle 中加入框架：
 
 ```groovy
